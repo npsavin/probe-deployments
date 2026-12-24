@@ -1,0 +1,12 @@
+name: Invented deployment
+on:
+  push:
+    branches: [main]
+permissions: {}
+concurrency: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "Invented deployment"
