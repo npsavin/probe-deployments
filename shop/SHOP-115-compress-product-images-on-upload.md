@@ -1,3 +1,3 @@
 # SHOP-115 Compress product images on upload
 
-Invented content for a demo, part 1.
+Invented content for a demo, part 2.
