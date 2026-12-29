@@ -1,3 +1,3 @@
 # SHOP-125 Let customers rate a delivery
 
-Invented content for a demo, part 1.
+Invented content for a demo, part 2.
